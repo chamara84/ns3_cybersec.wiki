@@ -14,6 +14,8 @@ Since we need to send the traffic between the DERs and the Aggregator through th
 *	Aggregator-DER2 remote IP 172.24.2.101
 *	Aggregator-DER3 remote IP 172.24.2.101
 *	Aggregator-DER4 remote IP 172.24.2.101
+
+
 The other parameters set in the GTNET multi are the variables received and transmitted. These are specified in the “From GTNET-SKT-x ” and “To GTNET-SKT-x” settings respectively. The ingress node is capable of finding out which DER or Aggregator it should forward the packet. This is made possible by including the DER index and the Aggregator index in the data sent over the GTNET card.
  
 ## Running the case in Runtime
